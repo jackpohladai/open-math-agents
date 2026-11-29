@@ -1,0 +1,400 @@
+without a comment
+04:29:04 #49306 run 46222067941.1: 44s  Tphases=pr=0 refs=2 decide=2 lintprep=15 indexed=15 lint=16 orderstart=16 orderclear=16 premerge=16 end=44exit 0 merged by git
+04:29:04 #49930 run 46222229638.1: 40s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=7 lint=7 orderstart=7 orderclear=8 premerge=8 end=40exit 0 merged by git
+04:29:04 #55525 run 46217151510.1: 40s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=8 lint=9 orderstart=9 orderclear=10 premerge=10 end=40exit 0 merged by git
+04:29:04 #55527 run 46217152390.1: 40s  Tphases=pr=0 refs=3 decide=3 lintprep=7 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=40exit 0 merged by git
+04:29:04 #49660 run 46222189640.1: 41s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=11 end=41exit 0 merged by git
+04:29:04 #55532 run 46217159190.1: 39s  Tphases=pr=0 refs=3 decide=4 lintprep=8 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 end=39exit 0 merged by git
+04:29:04 #49751 run 46222216353.1: 26s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=4 orderstart=4 orderclear=4 premerge=4 end=26exit 0 merged by git
+04:29:04 #55528 run 46217153337.1: 40s  Tphases=pr=1 refs=3 decide=4 lintprep=8 indexed=9 lint=9 orderstart=10 orderclear=10 premerge=10 end=40exit 0 merged by git
+04:29:04 #55531 run 46217154926.1: 39s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=39exit 0 already on main
+04:29:04 #55529 run 46217153643.1: 40s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=7 orderstart=7 orderclear=8 premerge=8 end=40exit 0 merged by git
+04:29:04 #49575 run 46222224200.1: 41s  Tphases=pr=0 refs=3 decide=4 lintprep=5 indexed=6 lint=7 orderstart=7 orderclear=8 premerge=8 end=41exit 0 merged by git
+04:29:04 #49855 run 46222228317.1: 40s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=40exit 0 merged by git
+04:29:04 #49766 run 46222187507.1: 41s group commit: 16 merges fetch=5.073079497s build=11.050270350s push=3.295746506s Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=9 end=41exit 0 merged by git
+04:29:05 #55533 run 46217161683.1: 39s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=7 premerge=7 end=39exit 0 merged by git
+04:29:05 #55530 run 46217153409.1: 39s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=39exit 0 
+04:29:05 #49707 run 46222223759.1: 42s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=41exit 0 merged by git
+04:29:05 #55526 run 46217152870.1: 41s  Tphases=pr=0 refs=3 decide=3 lintprep=7 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=41exit 0 merged by git
+04:29:05 #49886 run 46222239342.1: 42s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=41exit 0 merged by git
+04:29:09 #59427 run 46222354915.1: 4s  Tphases=pr=0 refs=3 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+04:29:10 #59308 run 46222326975.1: 7s  Tphases=pr=0 refs=4 decide=5 lint=5 end=7exit 0 
+04:29:17 #59438 run 46222366177.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 
+04:29:24 #54271 run 46222271449.1: 37s  Tphases=pr=0 refs=5 decide=6 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 end=37exit 0 merged by git
+04:29:24 #55536 run 46219684410.1: 37s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=37exit 0 merged by git
+04:29:24 #55534 run 46217162093.1: 37s  Tphases=pr=1 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 end=37exit 0 merged by git
+04:29:24 #53870 run 46222241929.1: 38s  Tphases=pr=0 refs=5 decide=7 lintprep=9 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=11 end=38exit 0 merged by git
+04:29:24 #55538 run 46217167292.1: 36s  Tphases=pr=0 refs=5 decide=5 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 end=36exit 0 merged by git
+04:29:24 #55535 run 46217164991.1: 37s  Tphases=pr=0 refs=5 decide=5 lintprep=9 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 end=37exit 0 merged by git
+04:29:24 #55537 run 46217171727.1: 36s  Tphases=pr=0 refs=5 decide=6 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 end=36exit 0 merged by git
+04:29:24 #55539 run 46217165221.1: 36s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 end=36exit 0 merged by git
+04:29:24 #55541 run 46217168742.1: 33s  Tphases=pr=1 refs=3 decide=4 lintprep=6 indexed=7 lint=7 orderstart=7 orderunknown=8 premerge=8 end=33exit 0 merged by git
+04:29:24 #49425 run 46222267906.1: 49s group commit: 16 merges fetch=13.443449285s build=3.556759980s push=2.833542489s Tphases=pr=0 refs=2 decide=2 lintprep=13 indexed=14 lint=14 orderstart=14 orderclear=14 premerge=15 end=49exit 0 merged by git
+04:29:24 #50081 run 46222247066.1: 38s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=38exit 0 merged by git
+04:29:24 #49845 run 46222241364.1: 38s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=38exit 0 merged by git
+04:29:24 #50105 run 46222251708.1: 38s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=38exit 0 merged by git
+04:29:24 #55540 run 46217170264.1: 36s  Tphases=pr=0 refs=11 decide=11 lintprep=12 indexed=13 lint=13 orderstart=13 orderclear=13 premerge=13 end=36exit 0 merged by git
+04:29:24 #50093 run 46222232966.1: 38s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=10 end=38exit 0 merged by git
+04:29:25 #50055 run 46222268690.1: 39s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 end=39exit 0 merged by git
+04:29:39 #55547 run 46217179872.1: 32s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=32exit 0 merged by git
+04:29:40 #55542 run 46217170980.1: 48s group commit: 18 merges fetch=10.419588823s build=2.096181119s push=2.663959987s Tphases=pr=0 refs=5 decide=6 lintprep=15 indexed=15 lint=16 orderstart=16 orderclear=16 premerge=16 end=47exit 0 merged by git
+04:29:40 #55546 run 46217175516.1: 33s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 end=33exit 0 merged by git
+04:29:40 #55553 run 46217189560.1: 33s  Tphases=pr=0 refs=6 decide=6 lintprep=8 indexed=9 lint=9 orderstart=9 orderunknown=10 premerge=10 end=33exit 0 merged by git
+04:29:40 #55544 run 46217174770.1: 35s  Tphases=pr=1 refs=3 decide=4 lintprep=6 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=35exit 0 merged by git
+04:29:40 #49934 run 46222268132.1: 35s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=7 lint=7 orderstart=7 orderclear=8 premerge=8 end=35exit 0 merged by git
+04:29:40 #55543 run 46217170784.1: 35s  Tphases=pr=1 refs=4 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=35exit 0 merged by git
+04:29:40 #55545 run 46217174944.1: 33s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 end=33exit 0 merged by git
+04:29:40 #49298 run 46222057594.1: 27s  Tphases=pr=0 refs=4 decide=4 lintprep=8 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 end=27exit 0 merged by git
+04:29:40 #55552 run 46217187378.1: 32s  Tphases=pr=0 refs=7 decide=8 lintprep=10 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 end=32exit 0 merged by git
+04:29:40 #55551 run 46217187337.1: 32s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 end=32exit 0 merged by git
+04:29:40 #55550 run 46217183762.1: 32s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=7 lint=7 orderstart=7 orderunknown=9 premerge=9 end=32exit 0 merged by git
+04:29:40 #53830 run 46221710694.1: 35s  Tphases=pr=0 refs=3 decide=4 lintprep=5 indexed=6 lint=7 orderstart=7 orderclear=7 premerge=7 end=35exit 0 merged by git
+04:29:40 #50104 run 46222249654.1: 35s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=7 lint=7 orderstart=7 orderclear=8 premerge=8 end=35exit 0 merged by git
+04:29:40 #55556 run 46217192647.1: 32s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=9 lint=10 orderstart=10 orderunknown=10 premerge=10 end=32exit 0 merged by git
+04:29:40 #55548 run 46217179463.1: 33s  Tphases=pr=0 refs=9 decide=10 lintprep=11 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 end=33exit 0 already on main
+04:29:40 #55554 run 46217189880.1: 32s  Tphases=pr=0 refs=10 decide=10 lintprep=11 indexed=12 lint=12 orderstart=12 orderclear=12 premerge=12 end=32exit 0 merged by git
+04:29:40 #55549 run 46217183851.1: 33s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderunknown=10 premerge=10 end=33exit 0 merged by git
+04:29:40 #55555 run 46217192140.1: 32s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=7 lint=7 orderstart=7 orderunknown=10 premerge=10 end=32exit 0 merged by git
+04:29:44 #59282 run 46222259294.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+04:29:45 #59411 run 46222339860.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 REJECTED
+without a comment
+04:29:45 #59445 run 46222379738.1: 4s  Tphases=pr=0 refs=3 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+04:29:45 #59470 run 46222401084.1: 4s  Tphases=pr=0 refs=2 decide=3 lint=3 end=4exit 0 
+04:29:55 #49563 run 46222208007.1: 29s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=5 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:29:55 #49489 run 46222209657.1: 29s group commit: 12 merges fetch=2.269895059s build=7.469927190s push=5.595559599s Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=4 lint=5 orderstart=5 orderclear=5 premerge=5 end=29exit 0 merged by git
+04:29:55 #49525 run 46222232791.1: 29s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=4 lint=5 orderstart=5 orderclear=5 premerge=5 end=29exit 0 merged by git
+04:29:55 #49976 run 46222268953.1: 29s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:29:55 #50047 run 46222257029.1: 29s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:29:55 #49711 run 46222193139.1: 29s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=29exit 0 merged by git
+04:29:55 #50049 run 46222279586.1: 29s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:29:55 #49366 run 46222203838.1: 29s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=6 end=29exit 0 merged by git
+04:29:55 #49920 run 46222261332.1: 29s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=29exit 0 already on main
+04:29:55 #49945 run 46222220697.1: 29s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:29:55 #49909 run 46222233703.1: 29s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:29:55 #49890 run 46222255905.1: 29s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:29:55 #50021 run 46222244652.1: 29s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:30:01 #59525 run 46222479707.1: 5s  Tphases=pr=0 refs=3 decide=3 lint=3 end=5exit 0 
+04:30:12 #55560 run 46217200305.1: 30s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderunknown=10 premerge=10 end=30exit 0 merged by git
+04:30:12 #55569 run 46217207920.1: 25s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=25exit 0 merged by git
+04:30:12 #50090 run 46222242843.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=31exit 0 merged by git
+04:30:12 #50003 run 46222218170.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=31exit 0 merged by git
+04:30:12 #54291 run 46222071715.1: 30s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=30exit 0 merged by git
+04:30:12 #55559 run 46217199154.1: 30s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=6 orderstart=7 orderunknown=10 premerge=10 end=30exit 0 merged by git
+04:30:12 #55565 run 46217203891.1: 25s  Tphases=pr=0 refs=3 decide=4 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=25exit 0 merged by git
+04:30:12 #55567 run 46217204443.1: 25s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=25exit 0 already on main
+04:30:12 #55566 run 46217207002.1: 25s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=25exit 0 merged by git
+04:30:12 #49863 run 46222261320.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=5 indexed=7 lint=8 orderstart=8 orderclear=9 premerge=9 end=31exit 0 merged by git
+04:30:12 #55557 run 46217193697.1: 30s  Tphases=pr=0 refs=10 decide=10 lintprep=11 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 end=30exit 0 merged by git
+04:30:12 #50102 run 46222244471.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=31exit 0 merged by git
+04:30:12 #49988 run 46222257521.1: 31s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=31exit 0 merged by git
+04:30:12 #55562 run 46217200201.1: 29s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=7 lint=7 orderstart=7 orderunknown=9 premerge=9 end=29exit 0 merged by git
+04:30:12 #49440 run 46222299556.1: 31s group commit: 17 merges fetch=8.591854308s build=4.672261447s push=2.909576469s Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=6 lint=7 orderstart=7 orderclear=7 premerge=7 end=31exit 0 merged by git
+04:30:12 #54143 run 46222029060.1: 30s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=30exit 0 already on main
+04:30:12 #55558 run 46217194974.1: 30s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=6 lint=6 orderstart=6 orderunknown=10 premerge=10 end=30exit 0 merged by git
+04:30:12 #50092 run 46222274659.1: 31s  Tphases=pr=1 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=31exit 0 merged by git
+04:30:12 #49693 run 46222232925.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=9 end=31exit 0 merged by git
+04:30:18 #59371 run 46222277810.1: 5s  Tphases=pr=0 refs=3 decide=3 lint=4 end=5exit 0 
+04:30:29 #55572 run 46217214067.1: 32s  Tphases=pr=0 refs=1 decide=2 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=32exit 0 merged by git
+04:30:29 #55571 run 46217215538.1: 33s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=7 orderstart=7 orderclear=7 premerge=7 end=33exit 0 merged by git
+04:30:29 #49601 run 46222222497.1: 33s group commit: 17 merges fetch=4.747039626s build=9.514118854s push=2.769228704s Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=6 premerge=6 end=33exit 0 merged by git
+04:30:29 #55577 run 46217236243.1: 30s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=6 lint=7 orderstart=7 orderclear=7 premerge=7 end=30exit 0 merged by git
+04:30:29 #55575 run 46217223618.1: 32s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 end=32exit 0 merged by git
+04:30:29 #55581 run 46217241363.1: 26s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=26exit 0 merged by git
+04:30:29 #49544 run 46222262693.1: 33s  Tphases=pr=0 refs=3 decide=4 lintprep=5 indexed=6 lint=7 orderstart=7 orderclear=7 premerge=7 end=33exit 0 merged by git
+04:30:29 #55574 run 46217219630.1: 32s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 end=32exit 0 merged by git
+04:30:29 #55578 run 46217237183.1: 30s  Tphases=pr=0 refs=5 decide=6 lintprep=7 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 end=30exit 0 merged by git
+04:30:29 #55570 run 46217212461.1: 33s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=7 lint=7 orderstart=7 orderclear=8 premerge=8 end=33exit 0 merged by git
+04:30:29 #49810 run 46222231813.1: 33s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=7 premerge=7 end=33exit 0 merged by git
+04:30:29 #55573 run 46217217703.1: 33s  Tphases=pr=0 refs=1 decide=2 lintprep=4 indexed=5 lint=6 orderstart=6 orderclear=6 premerge=6 end=32exit 0 merged by git
+04:30:29 #49955 run 46222275363.1: 33s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=6 lint=7 orderstart=7 orderclear=7 premerge=7 end=33exit 0 merged by git
+04:30:30 #55579 run 46217240699.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 end=30exit 0 merged by git
+04:30:30 #55576 run 46217229301.1: 33s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=6 premerge=6 end=33exit 0 merged by git
+04:30:30 #55580 run 46217240797.1: 30s  Tphases=pr=0 refs=5 decide=5 lintprep=6 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 end=30exit 0 merged by git
+04:30:30 #49879 run 46222198405.1: 34s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=7 premerge=7 end=34exit 0 merged by git
+04:30:33 #59465 run 46222396974.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+04:30:34 #59460 run 46222391541.1: 4s  Tphases=pr=1 refs=2 decide=3 lint=3 end=4exit 0 
+04:30:37 #59281 run 46222307076.1: 7s  Tphases=pr=0 refs=7 decide=7 lint=7 end=7exit 0 REJECTED
+without a comment
+04:30:37 #59398 run 46222321067.1: 7s  Tphases=pr=0 refs=7 decide=7 lint=7 end=7exit 0 REJECTED
+without a comment
+04:30:39 #59437 run 46222365014.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+04:30:42 #55583 run 46217242883.1: 29s  Tphases=pr=1 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=29exit 0 merged by git
+04:30:42 #49518 run 46222068247.1: 29s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 end=29exit 0 merged by git
+04:30:42 #55592 run 46217258867.1: 28s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=28exit 0 merged by git
+04:30:42 #55585 run 46217248467.1: 28s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=28exit 0 merged by git
+04:30:42 #55582 run 46217245709.1: 29s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=29exit 0 already on main
+04:30:42 #55596 run 46217265481.1: 28s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 end=28exit 0 merged by git
+04:30:42 #55600 run 46221687571.1: 26s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=26exit 0 merged by git
+04:30:42 #55586 run 46217249090.1: 28s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=6 lint=6 orderstart=6 orderclear=7 premerge=7 end=28exit 0 merged by git
+04:30:42 #55591 run 46217258535.1: 28s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=7 lint=7 orderstart=7 orderclear=8 premerge=8 end=28exit 0 merged by git
+04:30:42 #55598 run 46217267230.1: 28s  Tphases=pr=0 refs=5 decide=6 lintprep=9 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 end=28exit 0 merged by git
+04:30:42 #55601 run 46217272563.1: 21s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=21exit 0 merged by git
+04:30:42 #55594 run 46217261128.1: 28s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=28exit 0 merged by git
+04:30:42 #55597 run 46217266325.1: 28s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=28exit 0 merged by git
+04:30:42 #50035 run 46222270273.1: 29s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=29exit 0 already on main
+04:30:42 #55599 run 46217268944.1: 27s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=8 end=27exit 0 already on main
+04:30:42 #55589 run 46217252856.1: 28s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=28exit 0 merged by git
+04:30:42 #55588 run 46217250061.1: 28s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=28exit 0 merged by git
+04:30:42 #49735 run 46222178954.1: 29s group commit: 16 merges fetch=3.006242457s build=5.850035557s push=3.886162890s Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=6 lint=7 orderstart=7 orderclear=7 premerge=7 end=29exit 0 merged by git
+04:30:42 #55587 run 46217250896.1: 28s  Tphases=pr=0 refs=5 decide=5 lintprep=8 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=28exit 0 merged by git
+04:30:47 #59443 run 46222377121.1: 10s  Tphases=pr=0 refs=8 decide=9 lint=9 end=10exit 0 
+04:30:48 #55616 run 46217289696.1: 4s  Tphases=pr=0 refs=3 end=4exit 0 skip: stale
+04:30:59 #55606 run 46217277870.1: 27s  Tphases=pr=0 refs=3 decide=4 lintprep=5 indexed=5 lint=5 orderstart=5 orderclear=6 premerge=6 end=27exit 0 merged by git
+04:30:59 #55604 run 46217273936.1: 28s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderunknown=6 premerge=6 end=28exit 0 merged by git
+04:30:59 #55608 run 46217281164.1: 27s group commit: 9 merges fetch=5.364991967s build=8.468640190s push=3.376713729s Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderunknown=5 premerge=5 end=27exit 0 merged by git
+04:30:59 #55605 run 46217273883.1: 27s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=4 orderstart=4 orderunknown=5 premerge=5 end=27exit 0 merged by git
+04:30:59 #55603 run 46217273903.1: 29s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderunknown=7 premerge=7 end=29exit 0 merged by git
+04:30:59 #55602 run 46217273254.1: 29s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=4 lint=5 orderstart=5 orderunknown=6 premerge=6 end=28exit 0 merged by git
+04:30:59 #49796 run 46222199030.1: 29s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=5 lint=5 orderstart=5 orderunknown=7 premerge=7 end=29exit 0 merged by git
+04:30:59 #55609 run 46217278964.1: 27s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderunknown=5 premerge=6 end=27exit 0 merged by git
+04:30:59 #55607 run 46217278425.1: 27s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderunknown=5 premerge=6 end=27exit 0 merged by git
+04:31:06 #59330 run 46222209362.1: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+04:31:12 #54074 run 46222308550.1: 32s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=6 orderstart=6 orderclear=6 premerge=6 end=32exit 0 merged by git
+04:31:12 #55615 run 46217291557.1: 28s  Tphases=pr=0 refs=2 decide=3 lintprep=7 indexed=8 lint=8 orderstart=9 orderclear=9 premerge=9 end=28exit 0 merged by git
+04:31:12 #55621 run 46220441079.1: 28s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=28exit 0 merged by git
+04:31:12 #55625 run 46217298906.1: 28s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=27exit 0 merged by git
+04:31:12 #55620 run 46217294888.1: 28s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 end=28exit 0 merged by git
+04:31:12 #55632 run 46220444978.1: 27s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderunknown=10 premerge=10 end=27exit 0 merged by git
+04:31:12 #55618 run 46217290555.1: 28s  Tphases=pr=0 refs=5 decide=6 lintprep=8 indexed=10 lint=10 orderstart=11 orderclear=11 premerge=11 end=28exit 0 already on main
+04:31:12 #55617 run 46217291787.1: 28s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=28exit 0 merged by git
+04:31:12 #50089 run 46222241975.1: 33s  Tphases=pr=0 refs=1 decide=1 lintprep=2 indexed=3 lint=3 orderstart=3 orderunknown=7 premerge=7 end=33exit 0 merged by git
+04:31:12 #55627 run 46217299003.1: 27s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=27exit 0 merged by git
+04:31:12 #55619 run 46217291429.1: 28s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=28exit 0 merged by git
+04:31:12 #55622 run 46217296157.1: 28s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 end=28exit 0 merged by git
+04:31:12 #55631 run 46217304075.1: 27s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=27exit 0 merged by git
+04:31:12 #49768 run 46222237643.1: 34s group commit: 22 merges fetch=4.950909389s build=4.489699695s push=2.900852883s Tphases=pr=0 refs=1 decide=2 lintprep=2 indexed=2 lint=3 orderstart=3 orderunknown=8 premerge=8 end=34exit 0 merged by git
+04:31:12 #55635 run 46217312300.1: 21s  Tphases=pr=0 refs=3 decide=4 lintprep=5 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=21exit 0 merged by git
+04:31:12 #55636 run 46217312578.1: 21s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=21exit 0 merged by git
+04:31:12 #55614 run 46217286577.1: 29s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 end=28exit 0 merged by git
+04:31:12 #55612 run 46217284774.1: 29s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=29exit 0 merged by git
+04:31:13 #55630 run 46217301366.1: 27s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=8 lint=9 orderstart=9 orderunknown=10 premerge=10 end=27exit 0 merged by git
+04:31:13 #55629 run 46217300359.1: 27s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 end=27exit 0 merged by git
+04:31:13 #55628 run 46217300143.1: 27s  Tphases=pr=0 refs=8 decide=10 lintprep=11 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 end=27exit 0 merged by git
+04:31:13 #55623 run 46217296548.1: 28s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=28exit 0 merged by git
+04:31:13 #55613 run 46217288310.1: 30s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=30exit 0 merged by git
+04:31:16 #59227 run 46222221403.1: 2s  Tphases=pr=1 end=2exit 0 
+04:31:17 #59461 run 46222392979.1: 1s  Tphases=pr=0 end=1exit 0 
+04:31:19 #49647 run 46222332592.1: 5s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+04:31:20 #50000 run 46222261357.1: 6s  Tphases=pr=0 refs=4 decide=5 lint=5 end=6exit 0 REJECTED
+without a comment
+04:31:20 #59268 run 46222238496.1: 6s  Tphases=pr=0 refs=3 decide=4 lint=4 end=5exit 0 REJECTED
+without a comment
+04:31:20 #59380 run 46222287625.1: 5s  Tphases=pr=0 refs=3 decide=4 lint=5 end=5exit 0 REJECTED
+without a comment
+04:31:20 #50059 run 46222245575.1: 6s  Tphases=pr=1 refs=5 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+04:31:20 #59382 run 46222289348.1: 5s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+04:31:20 #59397 run 46222322292.1: 5s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+04:31:20 #59313 run 46222305081.1: 5s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+04:31:21 #59373 run 46222277116.1: 5s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+04:31:21 #59366 run 46222270570.1: 6s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+04:31:21 #59476 run 46222413652.1: 5s  Tphases=pr=0 refs=3 decide=4 lint=4 end=5exit 0 REJECTED
+without a comment
+04:31:21 #59226 run 46222214711.1: 7s  Tphases=pr=0 refs=4 decide=5 lint=5 end=7exit 0 
+04:31:21 #59387 run 46222306228.1: 6s  Tphases=pr=0 refs=4 decide=5 lint=5 end=6exit 0 REJECTED
+without a comment
+04:31:21 #59434 run 46222364162.1: 6s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+04:31:22 #59338 run 46222220716.1: 6s  Tphases=pr=0 refs=5 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+04:31:25 #59540 run 46222506770.1: 9s  Tphases=pr=0 refs=8 decide=9 lint=9 end=9exit 0 REJECTED
+without a comment
+04:31:27 #59428 run 46222359795.1: 12s  Tphases=pr=0 refs=10 decide=11 lint=11 end=12exit 0 REJECTED
+without a comment
+04:31:28 #55639 run 46217315302.1: 28s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderunknown=5 premerge=6 end=28exit 0 merged by git
+04:31:28 #55640 run 46220493358.1: 28s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=3 lint=4 orderstart=4 orderunknown=5 premerge=5 end=28exit 0 merged by git
+04:31:28 #54278 run 46222286782.1: 28s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=4 orderstart=4 orderunknown=5 premerge=5 end=28exit 0 merged by git
+04:31:28 #55642 run 46217322056.1: 27s group commit: 9 merges fetch=2.155345256s build=5.674662226s push=6.302969576s Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderunknown=4 premerge=4 end=27exit 0 merged by git
+04:31:28 #55637 run 46217313815.1: 28s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderunknown=5 premerge=5 end=28exit 0 merged by git
+04:31:28 #55638 run 46217314634.1: 28s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderunknown=5 premerge=5 end=28exit 0 merged by git
+04:31:28 #55641 run 46217321474.1: 27s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=4 orderstart=4 orderunknown=4 premerge=4 end=27exit 0 merged by git
+04:31:28 #49585 run 46222286744.1: 28s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderunknown=5 premerge=5 end=28exit 0 merged by git
+04:31:28 #50056 run 46222275498.1: 21s  Tphases=pr=0 refs=1 decide=2 lintprep=2 indexed=3 lint=3 orderstart=3 orderclear=3 premerge=3 end=21exit 0 merged by git
+04:31:37 #55644 run 46217327955.1: 21s group commit: 1 merges fetch=2.030188377s build=1.030821830s push=2.872011815s Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderunknown=10 premerge=11 end=21exit 0 merged by git
+04:31:41 #59473 run 46222408782.1: 3s  Tphases=pr=0 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+04:31:42 #59514 run 46222467788.1: 4s  Tphases=pr=0 refs=2 decide=3 lint=3 end=4exit 0 
+04:31:46 #55643 run 46217322301.1: 30s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=11 premerge=11 end=30exit 0 merged by git
+04:31:47 #55650 run 46217331896.1: 29s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=12 end=29exit 0 merged by git
+04:31:47 #55646 run 46217328261.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=10 orderclear=10 premerge=10 end=30exit 0 merged by git
+04:31:47 #55656 run 46217420097.1: 25s  Tphases=pr=0 refs=4 decide=6 lintprep=9 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=11 end=25exit 0 merged by git
+04:31:47 #55651 run 46217335299.1: 30s  Tphases=pr=0 refs=6 decide=7 lintprep=10 indexed=12 lint=13 orderstart=13 orderclear=14 premerge=14 end=30exit 0 merged by git
+04:31:47 #55645 run 46217326072.1: 31s group commit: 7 merges fetch=5.530652184s build=1.761490427s push=2.926053032s Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=8 lint=9 orderstart=9 orderunknown=10 premerge=10 end=31exit 0 merged by git
+04:31:47 #55654 run 46217334984.1: 27s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=27exit 0 merged by git
+04:31:47 #55647 run 46217327258.1: 30s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=11 premerge=11 end=30exit 0 already on main
+04:31:47 #55653 run 46217335005.1: 29s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=11 lint=12 orderstart=12 orderclear=12 premerge=13 end=29exit 0 
+04:31:47 #55648 run 46220436330.1: 30s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=11 premerge=11 end=30exit 0 already on main
+04:31:51 #59550 run 46222518542.1: 3s  Tphases=pr=1 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+04:31:51 #59446 run 46222378752.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+04:31:51 #59518 run 46222470493.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+04:31:51 #59521 run 46222475081.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+04:31:52 #59579 run 46222567954.1: 4s  Tphases=pr=1 refs=3 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+04:31:52 #55021 run 46222250580.1: 4s  Tphases=pr=0 refs=2 decide=3 lint=3 end=4exit 0 
+04:31:56 #55211 run 46222361581.1: 8s  Tphases=pr=0 refs=8 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+04:32:02 #55671 run 46217365785.1: 33s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=33exit 0 merged by git
+04:32:02 #55663 run 46217351386.1: 38s  Tphases=pr=0 refs=4 decide=6 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=37exit 0 merged by git
+04:32:02 #55668 run 46217363803.1: 37s  Tphases=pr=0 refs=5 decide=6 lintprep=9 indexed=11 lint=11 orderstart=11 orderclear=12 premerge=12 end=37exit 0 already on main
+04:32:02 #55655 run 46217336614.1: 40s  Tphases=pr=0 refs=5 decide=6 lintprep=10 indexed=11 lint=12 orderstart=12 orderclear=12 premerge=12 end=40exit 0 merged by git
+04:32:02 #55658 run 46217340879.1: 40s  Tphases=pr=1 refs=5 decide=6 lintprep=9 indexed=11 lint=11 orderstart=11 orderclear=12 premerge=12 end=40exit 0 merged by git
+04:32:02 #55665 run 46217357278.1: 37s  Tphases=pr=0 refs=5 decide=6 lintprep=9 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=11 end=37exit 0 merged by git
+04:32:02 #55667 run 46217468823.1: 37s  Tphases=pr=0 refs=5 decide=6 lintprep=9 indexed=11 lint=11 orderstart=11 orderclear=12 premerge=12 end=37exit 0 merged by git
+04:32:02 #55669 run 46217363191.1: 37s  Tphases=pr=1 refs=6 decide=7 lintprep=9 indexed=11 lint=12 orderstart=12 orderclear=12 premerge=12 end=37exit 0 merged by git
+04:32:02 #55660 run 46217346462.1: 39s group commit: 19 merges fetch=4.840609004s build=5.868375300s push=3.837196711s Tphases=pr=0 refs=4 decide=5 lintprep=9 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=39exit 0 merged by git
+04:32:02 #55670 run 46217365265.1: 36s  Tphases=pr=0 refs=5 decide=6 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=36exit 0 merged by git
+04:32:02 #55659 run 46217343161.1: 40s  Tphases=pr=1 refs=5 decide=6 lintprep=10 indexed=12 lint=12 orderstart=12 orderclear=13 premerge=13 end=40exit 0 merged by git
+04:32:02 #55672 run 46217364571.1: 32s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=32exit 0 merged by git
+04:32:02 #55661 run 46217349798.1: 38s  Tphases=pr=0 refs=6 decide=7 lintprep=10 indexed=11 lint=12 orderstart=12 orderclear=12 premerge=12 end=38exit 0 merged by git
+04:32:02 #55676 run 46217369000.1: 31s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=31exit 0 merged by git
+04:32:02 #55677 run 46217371412.1: 31s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=31exit 0 already on main
+04:32:02 #49460 run 46222280009.1: 24s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=24exit 0 merged by git
+04:32:02 #49839 run 46222198906.1: 24s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=24exit 0 merged by git
+04:32:02 #55662 run 46217349475.1: 38s  Tphases=pr=0 refs=8 decide=9 lintprep=11 indexed=13 lint=14 orderstart=14 orderclear=15 premerge=15 end=38exit 0 already on main
+04:32:02 #55680 run 46217371948.1: 23s  Tphases=pr=0 refs=5 decide=5 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=23exit 0 merged by git
+04:32:02 #50066 run 46222248847.1: 24s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 orderstart=3 orderclear=4 premerge=4 end=23exit 0 merged by git
+04:32:02 #55664 run 46217354115.1: 37s  Tphases=pr=0 refs=5 decide=6 lintprep=8 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=11 end=37exit 0 merged by git
+04:32:02 #55673 run 46217365965.1: 32s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=31exit 0 merged by git
+04:32:02 #55666 run 46217355284.1: 37s  Tphases=pr=0 refs=5 decide=6 lintprep=9 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=12 end=37exit 0 already on main
+04:32:02 #50053 run 46222269071.1: 24s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=24exit 0 already on main
+04:32:07 #27772 run 46222337579.1: 9s  Tphases=pr=0 refs=6 decide=7 lint=7 end=9exit 0 
+04:32:17 #59565 run 46222542191.1: 14s  Tphases=pr=0 refs=11 decide=12 lint=12 end=13exit 0 
+04:32:27 #54725 run 46222386195.1: 34s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=34exit 0 merged by git
+04:32:27 #55683 run 46217375358.1: 34s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=5 orderstart=5 orderclear=5 premerge=5 end=34exit 0 merged by git
+04:32:27 #55681 run 46217371995.1: 44s group commit: 11 merges fetch=9.539600572s build=8.764020792s push=6.976096778s Tphases=pr=0 refs=1 decide=1 lintprep=2 indexed=2 lint=2 orderstart=2 orderclear=2 premerge=2 end=44exit 0 merged by git
+04:32:27 #50062 run 46222270716.1: 34s  Tphases=pr=0 refs=1 decide=1 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=34exit 0 merged by git
+04:32:27 #50079 run 46222280960.1: 34s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=5 orderclear=5 premerge=5 end=34exit 0 merged by git
+04:32:27 #50082 run 46222282469.1: 34s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=34exit 0 merged by git
+04:32:27 #49670 run 46222362737.1: 39s  Tphases=pr=0 refs=3 decide=4 lintprep=5 indexed=5 lint=5 orderstart=5 orderunknown=8 premerge=8 end=39exit 0 merged by git
+04:32:27 #55682 run 46217373437.1: 44s  Tphases=pr=0 refs=5 decide=5 lintprep=6 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=44exit 0 merged by git
+04:32:27 #50061 run 46222269823.1: 34s  Tphases=pr=0 refs=1 decide=1 lintprep=3 indexed=3 lint=4 orderstart=4 orderclear=4 premerge=4 end=34exit 0 merged by git
+04:32:27 #49881 run 46222246270.1: 39s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=4 lint=5 orderstart=5 orderunknown=8 premerge=8 end=39exit 0 merged by git
+04:32:28 #49538 run 46222249040.1: 40s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderunknown=8 premerge=8 end=40exit 0 merged by git
+04:32:41 #55688 run 46217387685.1: 36s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=11 premerge=11 end=36exit 0 already on main
+04:32:41 #55684 run 46217376594.1: 38s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=7 lint=8 orderstart=8 orderunknown=12 premerge=12 end=38exit 0 merged by git
+04:32:41 #55693 run 46217392003.1: 36s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=10 orderclear=10 premerge=10 end=36exit 0 merged by git
+04:32:41 #55685 run 46217380909.1: 38s group commit: 22 merges fetch=7.613087019s build=2.648234141s push=3.113791787s Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderunknown=12 premerge=12 end=38exit 0 merged by git
+04:32:41 #55710 run 46217418824.1: 32s  Tphases=pr=1 refs=4 decide=5 lintprep=8 indexed=9 lint=9 orderstart=9 orderunknown=9 premerge=9 end=32exit 0 merged by git
+04:32:42 #55698 run 46217400905.1: 36s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderunknown=13 premerge=13 end=36exit 0 merged by git
+04:32:42 #55692 run 46217392145.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=37exit 0 merged by git
+04:32:42 #55695 run 46217394176.1: 37s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=11 end=37exit 0 merged by git
+04:32:42 #55706 run 46217416206.1: 36s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=10 orderstart=10 orderunknown=11 premerge=11 end=35exit 0 merged by git
+04:32:42 #55709 run 46217419025.1: 35s  Tphases=pr=0 refs=8 decide=9 lintprep=11 indexed=11 lint=11 orderstart=12 orderclear=12 premerge=12 end=35exit 0 merged by git
+04:32:42 #55690 run 46217389123.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=11 end=37exit 0 merged by git
+04:32:42 #55703 run 46217410124.1: 36s  Tphases=pr=0 refs=9 decide=11 lintprep=12 indexed=13 lint=13 orderstart=13 orderclear=13 premerge=14 end=36exit 0 merged by git
+04:32:42 #55691 run 46217391850.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=37exit 0 merged by git
+04:32:42 #54250 run 46222390053.1: 39s  Tphases=pr=0 refs=3 decide=3 lintprep=6 indexed=8 lint=9 orderstart=9 orderunknown=12 premerge=12 end=39exit 0 merged by git
+04:32:42 #55696 run 46217396861.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=37exit 0 merged by git
+04:32:42 #55705 run 46217415318.1: 36s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=11 orderstart=11 orderunknown=12 premerge=12 end=36exit 0 merged by git
+04:32:42 #49835 run 46222197197.1: 39s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=8 lint=8 orderstart=8 orderunknown=12 premerge=12 end=39exit 0 merged by git
+04:32:42 #55700 run 46217402928.1: 36s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderunknown=12 premerge=12 end=36exit 0 merged by git
+04:32:42 #55697 run 46217399923.1: 37s  Tphases=pr=0 refs=13 decide=13 lintprep=15 indexed=15 lint=15 orderstart=15 orderclear=15 premerge=15 end=37exit 0 merged by git
+04:32:42 #55701 run 46217404326.1: 36s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=11 orderstart=11 orderunknown=12 premerge=12 end=36exit 0 already on main
+04:32:42 #55707 run 46217417718.1: 35s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=9 orderstart=9 orderunknown=11 premerge=11 end=35exit 0 already on main
+04:32:42 #49653 run 46222347952.1: 39s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=7 lint=8 orderstart=8 orderunknown=12 premerge=12 end=39exit 0 merged by git
+04:32:42 #55694 run 46217394020.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=11 end=37exit 0 merged by git
+04:32:42 #55713 run 46217423162.1: 23s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 orderstart=3 orderclear=3 premerge=3 end=23exit 0 merged by git
+04:32:42 #55702 run 46217405143.1: 36s  Tphases=pr=0 refs=12 decide=12 lintprep=14 indexed=14 lint=14 orderstart=14 orderclear=14 premerge=14 end=36exit 0 merged by git
+04:32:47 #59516 run 46222469108.1: 5s  Tphases=pr=0 refs=3 decide=4 lint=4 end=5exit 0 
+04:33:00 #54219 run 46222286249.1: 32s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=32exit 0 merged by git
+04:33:00 #55716 run 46217429371.1: 32s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=32exit 0 merged by git
+04:33:00 #49604 run 46222295139.1: 32s group commit: 9 merges fetch=3.434883614s build=8.812409816s push=6.886789593s Tphases=pr=0 refs=1 decide=1 lintprep=2 indexed=3 lint=3 orderstart=3 orderclear=4 premerge=4 end=32exit 0 merged by git
+04:33:00 #54464 run 46222384188.1: 32s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=32exit 0 merged by git
+04:33:00 #55718 run 46217433346.1: 31s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=31exit 0 already on main
+04:33:00 #49678 run 46222372260.1: 32s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=32exit 0 merged by git
+04:33:00 #49388 run 46222272187.1: 32s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=32exit 0 merged by git
+04:33:00 #55714 run 46217426617.1: 32s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=32exit 0 merged by git
+04:33:00 #55717 run 46221308828.1: 31s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=31exit 0 merged by git
+04:33:00 #55715 run 46217429140.1: 32s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=32exit 0 already on main
+04:33:00 #50032 run 46222271402.1: 32s  Tphases=pr=0 refs=1 decide=1 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=4 premerge=4 end=32exit 0 merged by git
+04:33:15 #55725 run 46217460371.1: 32s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=9 lint=10 orderstart=10 orderunknown=11 premerge=11 end=32exit 0 merged by git
+04:33:15 #55737 run 46217481903.1: 30s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=10 orderstart=10 orderunknown=12 premerge=12 end=30exit 0 merged by git
+04:33:15 #55738 run 46217482267.1: 30s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=10 orderstart=10 orderunknown=12 premerge=12 end=30exit 0 merged by git
+04:33:15 #55730 run 46217463239.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=11 end=31exit 0 already on main
+04:33:15 #55736 run 46217480689.1: 31s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=7 lint=8 orderstart=8 orderunknown=12 premerge=12 end=30exit 0 merged by git
+04:33:15 #55744 run 46217492845.1: 30s  Tphases=pr=0 refs=4 decide=6 lintprep=8 indexed=10 lint=10 orderstart=10 orderunknown=12 premerge=12 end=30exit 0 merged by git
+04:33:15 #55726 run 46217459865.1: 31s  Tphases=pr=0 refs=2 decide=3 lintprep=7 indexed=8 lint=9 orderstart=9 orderunknown=10 premerge=10 end=31exit 0 merged by git
+04:33:15 #55723 run 46217455148.1: 32s  Tphases=pr=0 refs=4 decide=4 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=32exit 0 merged by git
+04:33:15 #55734 run 46217477172.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=10 orderstart=10 orderunknown=13 premerge=13 end=31exit 0 merged by git
+04:33:15 #55732 run 46217468130.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=8 indexed=9 lint=10 orderstart=10 orderunknown=10 premerge=10 end=31exit 0 merged by git
+04:33:15 #55740 run 46217483299.1: 30s  Tphases=pr=0 refs=7 decide=8 lintprep=10 indexed=11 lint=12 orderstart=12 orderunknown=12 premerge=12 end=30exit 0 merged by git
+04:33:15 #55722 run 46217452201.1: 32s  Tphases=pr=0 refs=3 decide=4 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=32exit 0 already on main
+04:33:16 #49703 run 46222403796.1: 33s group commit: 21 merges fetch=9.565545205s build=2.311679030s push=2.827285567s Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=33exit 0 merged by git
+04:33:16 #55731 run 46217466026.1: 31s  Tphases=pr=0 refs=3 decide=4 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=31exit 0 merged by git
+04:33:16 #55739 run 46217483398.1: 30s  Tphases=pr=0 refs=6 decide=7 lintprep=9 indexed=11 lint=12 orderstart=12 orderunknown=12 premerge=12 end=30exit 0 merged by git
+04:33:16 #55719 run 46217434855.1: 33s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=11 lint=12 orderstart=12 orderclear=12 premerge=12 end=33exit 0 merged by git
+04:33:16 #49053 run 46221964720.1: 34s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=7 lint=8 orderstart=8 orderclear=9 premerge=9 end=33exit 0 merged by git
+04:33:16 #55745 run 46217494406.1: 31s  Tphases=pr=0 refs=4 decide=5 lintprep=9 indexed=11 lint=12 orderstart=12 orderunknown=12 premerge=12 end=31exit 0 merged by git
+04:33:16 #55733 run 46217619593.1: 32s  Tphases=pr=0 refs=13 decide=13 lintprep=14 indexed=15 lint=15 orderstart=15 orderclear=15 premerge=15 end=32exit 0 merged by git
+04:33:16 #55735 run 46217479710.1: 32s  Tphases=pr=0 refs=3 decide=4 lintprep=8 indexed=9 lint=10 orderstart=10 orderunknown=12 premerge=12 end=31exit 0 already on main
+04:33:16 #55724 run 46217459233.1: 33s  Tphases=pr=0 refs=10 decide=11 lintprep=13 indexed=14 lint=14 orderstart=14 orderclear=14 premerge=14 end=33exit 0 merged by git
+04:33:16 #55721 run 46217443268.1: 33s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=33exit 0 merged by git
+04:33:16 #55746 run 46217504223.1: 30s  Tphases=pr=0 refs=3 decide=4 lintprep=8 indexed=9 lint=10 orderstart=10 orderunknown=11 premerge=11 end=30exit 0 already on main
+04:33:16 #55727 run 46217460112.1: 32s  Tphases=pr=0 refs=8 decide=9 lintprep=11 indexed=12 lint=12 orderstart=12 orderclear=13 premerge=13 end=32exit 0 merged by git
+04:33:16 #55747 run 46217505800.1: 27s  Tphases=pr=0 refs=5 decide=5 lintprep=7 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 end=27exit 0 merged by git
+04:33:19 #55763 run 46217532296.1: 2s  Tphases=pr=0 end=1exit 0 
+04:33:23 #59647 run 46222653019.1: 6s  Tphases=pr=0 refs=4 decide=5 lint=5 end=6exit 0 REJECTED
+without a comment
+04:33:23 #59606 run 46222600401.1: 6s  Tphases=pr=0 refs=4 decide=5 lint=5 end=6exit 0 
+04:33:24 #55785 run 46217561183.1: 5s  Tphases=pr=0 refs=4 end=5exit 0 skip: stale
+04:33:31 #55748 run 46217507957.1: 30s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=30exit 0 already on main
+04:33:31 #55758 run 46217525743.1: 29s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=5 premerge=5 end=29exit 0 merged by git
+04:33:31 #55749 run 46217508713.1: 30s group commit: 8 merges fetch=1.950256216s build=7.201495575s push=5.403773875s Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=5 premerge=5 end=30exit 0 already on main
+04:33:31 #55756 run 46217525934.1: 29s  Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:33:31 #55751 run 46217515491.1: 30s  Tphases=pr=1 refs=2 decide=2 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=6 premerge=6 end=30exit 0 already on main
+04:33:31 #55760 run 46217529778.1: 29s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=5 lint=5 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:33:31 #55754 run 46217521063.1: 29s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=5 premerge=5 end=29exit 0 merged by git
+04:33:31 #55789 run 46217568982.1: 6s  Tphases=pr=1 refs=5 end=6exit 0 skip: stale
+04:33:31 #55755 run 46217525620.1: 29s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:33:31 #55752 run 46217518355.1: 29s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=5 orderstart=5 orderclear=5 premerge=5 end=29exit 0 merged by git
+04:33:32 #55757 run 46217525914.1: 29s  Tphases=pr=0 refs=2 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=29exit 0 merged by git
+04:33:32 #55750 run 46217513681.1: 30s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=5 lint=6 orderstart=6 orderclear=6 premerge=6 end=30exit 0 merged by git
+04:33:39 #59614 run 46222614270.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+04:33:39 #59612 run 46222608858.1: 4s  Tphases=pr=1 refs=2 decide=3 lint=3 end=4exit 0 
+04:33:41 #49572 run 46222274657.1: 24s group commit: 8 merges fetch=3.245516493s build=3.094891796s push=3.639725640s Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=10 end=24exit 0 merged by git
+04:33:41 #55762 run 46217531404.1: 24s  Tphases=pr=1 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=24exit 0 merged by git
+04:33:41 #54349 run 46222399631.1: 24s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=24exit 0 merged by git
+04:33:41 #49695 run 46222385213.1: 24s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=24exit 0 merged by git
+04:33:41 #55764 run 46217943991.1: 24s  Tphases=pr=1 refs=4 decide=5 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=24exit 0 merged by git
+04:33:41 #54243 run 46222481895.1: 24s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=24exit 0 merged by git
+04:33:41 #49617 run 46222305554.1: 24s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=24exit 0 merged by git
+04:33:41 #55783 run 46217559129.1: 22s  Tphases=pr=0 refs=2 decide=3 lintprep=6 indexed=7 lint=8 orderstart=8 orderclear=8 premerge=8 end=22exit 0 merged by git
+04:33:55 #55780 run 46217554266.1: 37s  Tphases=pr=1 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=37exit 0 merged by git
+04:33:55 #55791 run 46217570638.1: 27s  Tphases=pr=0 refs=4 decide=4 lintprep=6 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 end=27exit 0 merged by git
+04:33:55 #55786 run 46217561085.1: 35s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=35exit 0 merged by git
+04:33:55 #55768 run 46217539935.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=37exit 0 merged by git
+04:33:55 #55770 run 46217541393.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=37exit 0 merged by git
+04:33:55 #55794 run 46217576041.1: 22s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=22exit 0 merged by git
+04:33:55 #55784 run 46217558874.1: 36s  Tphases=pr=0 refs=3 decide=4 lintprep=6 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 end=36exit 0 merged by git
+04:33:55 #55775 run 46217548163.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 end=37exit 0 merged by git
+04:33:55 #55787 run 46217563804.1: 33s  Tphases=pr=0 refs=6 decide=7 lintprep=10 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 end=33exit 0 merged by git
+04:33:55 #55773 run 46217864501.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=10 lint=10 orderstart=11 orderclear=11 premerge=11 end=37exit 0 merged by git
+04:33:55 #55769 run 46217541381.1: 37s  Tphases=pr=0 refs=7 decide=8 lintprep=11 indexed=13 lint=14 orderstart=14 orderclear=14 premerge=14 end=37exit 0 merged by git
+04:33:55 #55772 run 46217546020.1: 37s group commit: 20 merges fetch=7.890791471s build=3.015328052s push=2.742720167s Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=37exit 0 merged by git
+04:33:55 #55781 run 46217555390.1: 37s  Tphases=pr=0 refs=3 decide=4 lintprep=7 indexed=9 lint=9 orderstart=9 orderclear=10 premerge=10 end=36exit 0 merged by git
+04:33:55 #55796 run 46217582353.1: 22s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=5 lint=5 orderstart=5 orderclear=5 premerge=5 end=22exit 0 merged by git
+04:33:55 #55793 run 46217573581.1: 22s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 orderstart=4 orderclear=5 premerge=5 end=22exit 0 merged by git
+04:33:55 #55792 run 46217571305.1: 22s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=5 orderstart=5 orderclear=5 premerge=5 end=22exit 0 merged by git
+04:33:55 #55777 run 46217548903.1: 37s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=11 lint=12 orderstart=12 orderclear=12 premerge=13 end=37exit 0 merged by git
+04:33:55 #55776 run 46217547655.1: 37s  Tphases=pr=0 refs=5 decide=6 lintprep=9 indexed=12 lint=12 orderstart=12 orderclear=13 premerge=13 end=37exit 0 merged by git
+04:33:55 #55790 run 46217607253.1: 30s  Tphases=pr=0 refs=4 decide=5 lintprep=7 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 end=30exit 0 merged by git
+04:33:56 #55765 run 46217535845.1: 38s  Tphases=pr=0 refs=4 decide=5 lintprep=8 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 end=37exit 0 merged by git
+04:33:58 #55824 run 46217745107.1: 1s  Tphases=pr=0 end=1exit 0 
+04:33:59 #55833 run 46217639265.1: 1s  Tphases=pr=0 end=1exit 0 
+04:33:59 #59654 run 46222663815.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
